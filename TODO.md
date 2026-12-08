@@ -187,6 +187,7 @@ up to date at the end of every milestone.
   `television/volume-mute`, `duration/integer` with the unit `hours` (listed
   by `DEVICE_FEATURE_UNITS_BY_CATEGORY` for `duration`). Store category
   `multimedia`.
+- 2026-12-08 — Logo: forbidden; https://www.epson.eu/en_EU/terms-of-use: the Epson logo may not be used without prior written permission of Seiko Epson Corporation. Trademark notice kept. Holder read there: Seiko Epson Corporation.
 
 ## Next patch
 

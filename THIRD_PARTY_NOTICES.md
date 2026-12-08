@@ -50,3 +50,5 @@ is reproduced.
 The structure of the app, the `/data` store, the command queue and budget,
 and the handler wiring follow integrations of the same author, under the
 Apache License 2.0 of this repository.
+
+Epson and its logo are trademarks of Seiko Epson Corporation. This integration is unofficial and is not affiliated with, endorsed or sponsored by Seiko Epson Corporation.

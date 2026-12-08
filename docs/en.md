@@ -119,3 +119,5 @@ network.
   its address changes, it becomes a new device.
 - No lens, keystone, volume, freeze or picture settings yet.
 - Never tested with a real device: the real answers may differ.
+
+Epson and its logo are trademarks of Seiko Epson Corporation. This integration is unofficial and is not affiliated with, endorsed or sponsored by Seiko Epson Corporation.

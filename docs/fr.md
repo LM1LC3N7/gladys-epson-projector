@@ -130,3 +130,5 @@ Rien ne quitte votre réseau local.
 - Pas encore d'objectif, de trapèze, de volume, de gel d'image ni de réglages
   d'image.
 - Jamais testée avec un vrai appareil : les vraies réponses peuvent différer.
+
+Epson et son logo sont des marques de Seiko Epson Corporation. Cette intégration est non officielle, sans lien avec Seiko Epson Corporation ni approuvée par Seiko Epson Corporation.
